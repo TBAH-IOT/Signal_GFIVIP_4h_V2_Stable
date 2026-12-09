@@ -1,6 +1,7 @@
 {
-  "start_ms": 1704067200000,
-  "end_ms": 1796405400000,
+  "start_ms": 1777593600000,
+  "history_start_ms": 1776973500000,
+  "end_ms": 1796783400000,
   "coins": [
     "BTC",
     "ETH",
@@ -29,13 +30,13 @@
       "files": {
         "5m": {
           "file": "data/BTC_5m.npz",
-          "sha256": "e1f769a7eca3b661b7747717ceca2cb062d76de2f5a2d5fbbc8955fe4a29fd01",
-          "rows": 307795
+          "sha256": "f99edc97229067241a89819746366d470e6092accbed8464e366db8353b48d89",
+          "rows": 63967
         },
         "15m": {
           "file": "data/BTC_15m.npz",
-          "sha256": "1b056ec8ff19f0c4f6dff9aa111307fcd541a23346714af590bf0e44598e2b45",
-          "rows": 103288
+          "sha256": "b16e59b621947c57ffc7a33a7886834f9377099ad98a65a56c1fde04d8672398",
+          "rows": 22012
         }
       }
     },
@@ -44,13 +45,13 @@
       "files": {
         "5m": {
           "file": "data/ETH_5m.npz",
-          "sha256": "82e38ca083b39efe7aaa8923be9fd9a5424315e7e24e29b30b4aecf52c78edba",
-          "rows": 307795
+          "sha256": "5c4ab6be07d76df82fb8c8e427f846dae39215d7598e0a2901b1843106eb0f6c",
+          "rows": 63967
         },
         "15m": {
           "file": "data/ETH_15m.npz",
-          "sha256": "ca44ffa9cb1095566614f34483ef243cc0af966880e7cd54d619953ad755ae8e",
-          "rows": 103288
+          "sha256": "c89f6fc27dc8d2d962ed5fed35d727f4ab21f07afe1d7b560a13ca208ed34241",
+          "rows": 22012
         }
       }
     },
@@ -59,13 +60,13 @@
       "files": {
         "5m": {
           "file": "data/SOL_5m.npz",
-          "sha256": "072c86844a3b3b078f8c1660c50ba0ac8adece4c37d56b3c3604b9e0138d0e30",
-          "rows": 307795
+          "sha256": "f9895c16f9a9741c6d908e5adf9d1f6991dd1921312ce11d94e907013b18aa9b",
+          "rows": 63967
         },
         "15m": {
           "file": "data/SOL_15m.npz",
-          "sha256": "02b4fe3799e8cb22f2c6d76ce2cab24e42803b92135dbf42a40588743688b3a1",
-          "rows": 103288
+          "sha256": "fe3bbbf0df14155fb68b9911b3b829c9a8518ed089d8dfa81084fc50cf5ab1e9",
+          "rows": 22012
         }
       }
     },
@@ -74,13 +75,13 @@
       "files": {
         "5m": {
           "file": "data/ZEC_5m.npz",
-          "sha256": "feac64881a2d946d209f9518fdc1149e2e43a7348c7a4a0812fb677a443da124",
-          "rows": 307795
+          "sha256": "f47a29dbc624097c76db2bc6238b197240d3d8941f7b3ee4375da610fba2d1ff",
+          "rows": 63967
         },
         "15m": {
           "file": "data/ZEC_15m.npz",
-          "sha256": "68a71a684825f26b6ac16ad8084ce4a99527cc1ed83a73f843989d5b5c551e7f",
-          "rows": 103288
+          "sha256": "59b10ad609404f3d6356e0ef85d47f0ff5171167cb7496ca73f6f8dbdd953433",
+          "rows": 22012
         }
       }
     },
@@ -89,13 +90,13 @@
       "files": {
         "5m": {
           "file": "data/BNB_5m.npz",
-          "sha256": "bfde953c4a19914c1ab87e4494b10de8b1cc0a5af71b4749bc11c6f8722a6ea9",
-          "rows": 307795
+          "sha256": "2c062ca72574e9f5fbd53bc419c83ad88b4d57a37ebb174663217f2594d122bd",
+          "rows": 63967
         },
         "15m": {
           "file": "data/BNB_15m.npz",
-          "sha256": "c9ec131b2d6864104efed345fbd371c9d41e4b77bf141d220667896ac56646e1",
-          "rows": 103288
+          "sha256": "40dcc7d9dddff63cfdc2a25220b9361882b0dd2dc20a93b35d5a326cd5117002",
+          "rows": 22012
         }
       }
     },
@@ -104,13 +105,13 @@
       "files": {
         "5m": {
           "file": "data/XRP_5m.npz",
-          "sha256": "64d1dd9ed440985484b7e9a9d7c437015dc32a4f7e1eb694e93afef68beeb98d",
-          "rows": 307795
+          "sha256": "23818c18432ad7ac9acc1e3f6f9660bfe5183496bc2bab190e75e9e948c92229",
+          "rows": 63967
         },
         "15m": {
           "file": "data/XRP_15m.npz",
-          "sha256": "353e702567fd6ad8ad6dcbd862ab018e10f2754b35625ca5cba5ca66433f8f2a",
-          "rows": 103288
+          "sha256": "e91dc3fae86641c95f454afeaec0db1d5b2c937514e31732807ec04b2bde9ce8",
+          "rows": 22012
         }
       }
     },
@@ -119,13 +120,13 @@
       "files": {
         "5m": {
           "file": "data/NEAR_5m.npz",
-          "sha256": "29c445eeab2dc6dda8d4cc272c8d85452ecd54d598656dc2f438cfc9858c44e0",
-          "rows": 307795
+          "sha256": "9c6afc2f72800c113b04387fbd625a1185ae4732083b99bee6dcaf1c36a5591e",
+          "rows": 63967
         },
         "15m": {
           "file": "data/NEAR_15m.npz",
-          "sha256": "1544b165e1332c6fbd008bb96dcd963884373bc0fe402f33f9145bfc7491cf8c",
-          "rows": 103288
+          "sha256": "3e64d4115e301b490fa8a195f161bcbf132c18c2f12574cf94ced6b7d0d54e07",
+          "rows": 22012
         }
       }
     },
@@ -134,13 +135,13 @@
       "files": {
         "5m": {
           "file": "data/DOGE_5m.npz",
-          "sha256": "2e505b4de8e71bb5367386cb4bc30e4e56f7fc9bb7ad55adc382a6881c48e7bb",
-          "rows": 307795
+          "sha256": "9601169db5390b565ee05cfbd134ca95e3707d8d0f4ed1846a75863c62ff6dc6",
+          "rows": 63967
         },
         "15m": {
           "file": "data/DOGE_15m.npz",
-          "sha256": "9ed4a6b1a8a3d724152f8053f5cb2a751d8daa45f81847c4affa134324f4788c",
-          "rows": 103288
+          "sha256": "e1cc49414c4ae18fe19130288e07fa65f8cc147cb5fa84af3842463d2a6957ac",
+          "rows": 22012
         }
       }
     },
@@ -149,13 +150,13 @@
       "files": {
         "5m": {
           "file": "data/UNI_5m.npz",
-          "sha256": "bb914506894d3ca1044afff7cd18f022332866f7dd4ed373a6db29911f09f208",
-          "rows": 307795
+          "sha256": "2a09d0b6ef6fa1b36e4db87c12771d44f873715ca1a441b7e42ae86aa48d0dfc",
+          "rows": 63967
         },
         "15m": {
           "file": "data/UNI_15m.npz",
-          "sha256": "ceaf6037a37ca31151e515aff34eafd88f4fd4b9200ef85766641f9951e41c80",
-          "rows": 103288
+          "sha256": "b37e008a37872ccc34436923f133bb8753bdc56a861d4f2bde6e8068b7c90cc1",
+          "rows": 22012
         }
       }
     },
@@ -164,13 +165,13 @@
       "files": {
         "5m": {
           "file": "data/SUI_5m.npz",
-          "sha256": "76c7c265b2b1f04221b6aa258aaf4facadee47a70f1aea82f61ec780cdeb283d",
-          "rows": 307795
+          "sha256": "fa36c3588af1073af3b71064b16a809b43e462d5bd083a2545b44a4ece7777b8",
+          "rows": 63967
         },
         "15m": {
           "file": "data/SUI_15m.npz",
-          "sha256": "410c4d6c9ab4af5708568900191a3894bad392582389301f23c650f5d0de6b5a",
-          "rows": 103288
+          "sha256": "f8c311ee4acc78f8452fca04448039460c35ef642934c09c931786a48e34e30d",
+          "rows": 22012
         }
       }
     },
@@ -179,13 +180,13 @@
       "files": {
         "5m": {
           "file": "data/ENA_5m.npz",
-          "sha256": "ea456b1103859460795817e2a15210862101d918ee1100a7dc6468f91dde5c20",
-          "rows": 281149
+          "sha256": "dbdc9f9a7d24945cba9329c592beffb6236d03215f9ed06711c23d911283134b",
+          "rows": 63967
         },
         "15m": {
           "file": "data/ENA_15m.npz",
-          "sha256": "8d776b47f1dc51a5b20b7afd0f227eafd8021f7ba477576c48015908763da1c7",
-          "rows": 93717
+          "sha256": "5f628233c59dd600837ed482909989d48281c1ccc709f7e0ee216c16f2ee14b9",
+          "rows": 22012
         }
       }
     },
@@ -194,13 +195,13 @@
       "files": {
         "5m": {
           "file": "data/LINK_5m.npz",
-          "sha256": "bd8ea72aa295bce0fef8caa458572d73a1fa4559fe44084e7e1b8d6eef9a684d",
-          "rows": 307795
+          "sha256": "3708c0a920400cde2ec234026f5e27ad5b08a7b233889d410127e40466281e22",
+          "rows": 63967
         },
         "15m": {
           "file": "data/LINK_15m.npz",
-          "sha256": "2652a0dc15ce2ed7e4fd3d2cba94a23ea6690797847fef585230ec0c41efe5b0",
-          "rows": 103288
+          "sha256": "c94d6abbfd18883f9403da77cabb890a0b8c1912ba168a7e8050e09353b1406f",
+          "rows": 22012
         }
       }
     },
@@ -209,13 +210,13 @@
       "files": {
         "5m": {
           "file": "data/AVAX_5m.npz",
-          "sha256": "cab72a9779ab1dff6595478096debfd996d013439462f6b0efedb194a50dcfc6",
-          "rows": 307795
+          "sha256": "e4c19b1e42d1463a44e142a0ff2fe34c32c01ada51b681aa086476762e7d8d3f",
+          "rows": 63967
         },
         "15m": {
           "file": "data/AVAX_15m.npz",
-          "sha256": "9bc65c412aed157eb9ea5675f7e15cfd0a1628fcd6bc9492831f4af1144852cd",
-          "rows": 103288
+          "sha256": "be0b98bac34ea252bd8f29b0525f6e32914b47b833321dcf76df4054a588cb59",
+          "rows": 22012
         }
       }
     },
@@ -224,13 +225,13 @@
       "files": {
         "5m": {
           "file": "data/ADA_5m.npz",
-          "sha256": "0169856f205c9cd0993c726fcd4dfaec373a31d034fa8d7b4b95e73b75c3ea7f",
-          "rows": 307795
+          "sha256": "9a413bdd7f7126bbae27e6e794a2c1a6f7e1fbb0ee970344d5181349e5bb7b6e",
+          "rows": 63967
         },
         "15m": {
           "file": "data/ADA_15m.npz",
-          "sha256": "2d5f445e2ab92c333e72183e322e49c03466fd1df79d8aed5b57eabe8870692c",
-          "rows": 103288
+          "sha256": "028f454fc4cf6fe03e38f0f5822e7cec9d73012e6cc7f2fd690c6018ce5e1898",
+          "rows": 22012
         }
       }
     },
@@ -239,13 +240,13 @@
       "files": {
         "5m": {
           "file": "data/BCH_5m.npz",
-          "sha256": "0b210697d33fe3384059c8275f120165b3789d5bd55574ae0db9ced9ec549a14",
-          "rows": 307795
+          "sha256": "796819781d860bce431f9394066d7ab9bde48fb43aca9817feeb702c0be7d585",
+          "rows": 63967
         },
         "15m": {
           "file": "data/BCH_15m.npz",
-          "sha256": "1ffc940ddf5b3ac8091f61252ef441bf61e5cc99d359ea11d19a4a72cf2dfdaf",
-          "rows": 103288
+          "sha256": "4053564b2fd8b3a0d21c1537fa7c52b5d3e78fa65de65e7885845df3e3b07028",
+          "rows": 22012
         }
       }
     },
@@ -254,13 +255,13 @@
       "files": {
         "5m": {
           "file": "data/FIL_5m.npz",
-          "sha256": "c4dfcc26191042bdd33b27f869e7274b5c02ac484d12155b2f16041fb29232ea",
-          "rows": 307795
+          "sha256": "dc0ac8e4e69c6236c0e1a156f1c703f3c2f1e547a5eaef86420783e1f7d85d54",
+          "rows": 63967
         },
         "15m": {
           "file": "data/FIL_15m.npz",
-          "sha256": "0659d95a0b6f0dfc8756835f4d77414251a09eef92347014be42c3a7292bd2e7",
-          "rows": 103288
+          "sha256": "5638a24476905db1b35fbb8028836d1de714f9ac6b109d06c5b806f4996d1d34",
+          "rows": 22012
         }
       }
     },
@@ -269,13 +270,13 @@
       "files": {
         "5m": {
           "file": "data/LTC_5m.npz",
-          "sha256": "7c22541562e7b3428e960ae6185aeb1c2ff296af5b63fb7d78d90c829e390389",
-          "rows": 307795
+          "sha256": "75eb57a37d54a1265debb41ec966f574fa8ef40ffff652ad84a9d369c44d51da",
+          "rows": 63967
         },
         "15m": {
           "file": "data/LTC_15m.npz",
-          "sha256": "d6c7efbde426d11e283e71e8a339b06b8c341b2887be80f426d897a1fedca7f2",
-          "rows": 103288
+          "sha256": "fa20d44d11479db22e6425b420789c17dfebd29295e9b6aeb0ca4bd506eac085",
+          "rows": 22012
         }
       }
     },
@@ -284,13 +285,13 @@
       "files": {
         "5m": {
           "file": "data/DOT_5m.npz",
-          "sha256": "5f8318210f2df75ffbd34078dbbfd992961e3de34b8f00ac4b245937a27acc38",
-          "rows": 307795
+          "sha256": "12b029e4b3afe4f8608c67393cca9b1c045106262f358fcfcc2acda3cd2bb46f",
+          "rows": 63967
         },
         "15m": {
           "file": "data/DOT_15m.npz",
-          "sha256": "39cb808008d401e1bf1666603ef2a9d557a4d537443959fb57e4746059a91516",
-          "rows": 103288
+          "sha256": "b5d8c7facda7f6a925111fbbef22dac2c0fcc02e2c0f4504782f014fdfd21136",
+          "rows": 22012
         }
       }
     },
@@ -299,13 +300,13 @@
       "files": {
         "5m": {
           "file": "data/ARB_5m.npz",
-          "sha256": "7507609aa3fbafc6e7ba43124b78a468e4608de284352bfd8e8b17dd54cd006a",
-          "rows": 307795
+          "sha256": "aba505c14185904c0c648a172120452ebacedf044f3ab20e5b7a3bcfe1fa2674",
+          "rows": 63967
         },
         "15m": {
           "file": "data/ARB_15m.npz",
-          "sha256": "6a90e45ae015abea10af03793fc9b836b5190f7f5c61c157a99d53e82dc4d6ac",
-          "rows": 103288
+          "sha256": "b1241d98ec9cdd36376ff64b3fcbbbf42f625413f5fdecd188153534ec1dc6c2",
+          "rows": 22012
         }
       }
     },
@@ -314,19 +315,27 @@
       "files": {
         "5m": {
           "file": "data/AAVE_5m.npz",
-          "sha256": "046ccee9b4f72fe3f90515ec2f3b5cd3d0ffe1b99949f4a717501a2cd5e0db05",
-          "rows": 307795
+          "sha256": "8efe7c65c9e97b0c33c6271bf53289131d2d058ae40b18c2d15e242729b6c7d4",
+          "rows": 63967
         },
         "15m": {
           "file": "data/AAVE_15m.npz",
-          "sha256": "92a0325f7e97d254b571ec718fd1b26b2141e94e448ddb4790ec4b7e31081316",
-          "rows": 103288
+          "sha256": "c948c88eb37c3dfcb59352b4fc240fa1b9ba3416b65de09dca152d39415c6f18",
+          "rows": 22012
         }
       }
     }
   ],
-  "last_complete_local_date": "2026-12-04",
+  "captured_server_ms": 1796783535177,
+  "last_complete_local_date": "2026-12-08",
   "timezone": "Asia/Bangkok",
-  "history_policy": "Includes 689 closed15m warmup bars before2024 where listed; no synthetic prelisting prices. Last source row contributes only its open.",
-  "source_update_manifest_sha256": "f0337bd14f2eedfc9a19778005867eae2fc8bf62e44bd1fe404dfbe2f3a71b71"
+  "history_policy": "Fresh account at 2026-05-01 00:00 UTC. 689 prior closed15m bars are feature warmup only; no carried positions/PnL. Last source row contributes only its open.",
+  "source": "Binance USD-M klines5m/15m and premiumIndexKlines15m; append official REST, preserve audited closed prefix.",
+  "checks": {
+    "all_20_coins_complete": true,
+    "five_to_fifteen_ohlc_match": true,
+    "no_missing_closed_values": true,
+    "audited_old_prefix_hashes": true,
+    "terminal_open_only": true
+  }
 }

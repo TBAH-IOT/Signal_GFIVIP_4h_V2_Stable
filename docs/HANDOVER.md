@@ -4,7 +4,7 @@
 
 - Mã factor/onset, ATR, lịch entry và engine backtest khớp lệnh.
 - Cấu hình chỉ dành cho V2 ổn định trong `strategy.json`.
-- 40 tệp dữ liệu 5m/15m của 20 coin, có checksum; snapshot cuối ngày 04/12/2026 UTC+7.
+- 40 tệp dữ liệu 5m/15m của 20 coin, có checksum; snapshot từ 01/05/2026 đến 09:30 ngày 09/12/2026 UTC+7; Max DD cuối ngày đến 08/12/2026.
 - Bộ kết quả chuẩn và hình vốn cuối ngày trong `reference_results/`.
 - Đối chiếu độc lập fill/phí/NAV, test tình huống biên, CI và hướng dẫn chạy Windows/macOS/Linux.
 - Đặc tả checkpoint, outbox, các event trailing và tiêu chí nghiệm thu live.

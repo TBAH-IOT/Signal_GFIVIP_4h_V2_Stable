@@ -42,7 +42,7 @@ Payload đề xuất cho `stop.updated`:
       "previous_stop": 96.0,
       "next_stop": 101.235,
       "completed_high": 102.0,
-      "model_version": "2.1.0"
+      "model_version": "2.1.1"
     }
 
 Timestamp 0 trong ví dụ là placeholder; production dùng milliseconds UTC thật. Tách thời điểm thị trường, lúc hệ thống biết dữ liệu và lúc gửi tới người dùng để đo độ trễ. Hiển thị UTC+7 trên giao diện.

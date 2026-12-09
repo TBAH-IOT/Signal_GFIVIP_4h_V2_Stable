@@ -1,5 +1,9 @@
 # Đặc tả V2 ổn định
 
+## Phạm vi tài khoản
+
+Backtest chỉ từ **01/05/2026 00:00 UTC** đến thời điểm snapshot hiện tại ghi trong manifest. Khởi tạo vốn mới 10.000 USDT tại mốc đó. 689 nến 15 phút trước mốc chỉ để tính factor/ATR/onset; không carry vị thế hoặc PNL. WR và PNL gồm lệnh đã đóng đến snapshot; DD chỉ từ NAV sau phí cuối các ngày UTC+7 đã hoàn tất.
+
 ## Quy tắc tín hiệu
 
 Tất cả timestamp nội bộ là milliseconds UTC. Danh mục, thứ tự ưu tiên và SHA256 dữ liệu nằm trong `manifest.json`. Khung tính factor là **15 phút**; chân trời của MOM và thời gian giữ là **4 giờ**. ATR trailing được xử lý trên **5 phút**.

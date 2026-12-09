@@ -2,7 +2,7 @@
 
 Mã chiến lược LONG và backtest độc lập cho **MOM quantile 3% + BASIS ≤ −0,10% + ATR trailing**. Gói bàn giao cho developer gồm dữ liệu đóng băng, bộ kiểm chứng, biểu đồ vốn và tài liệu tích hợp thông báo. Chạy offline, không cần API key.
 
-**Bản bàn giao:** 2.1.0 · đóng gói ngày 09/12/2026. **Snapshot kiểm chứng:** từ 01/01/2024 00:00 UTC đến hết ngày 04/12/2026, UTC+7. Ngày đóng gói và ngày cuối của dữ liệu là hai mốc riêng.
+**Bản bàn giao:** 2.1.1 · đóng gói ngày 09/12/2026. **Kỳ backtest:** tài khoản mới từ 01/05/2026 00:00 UTC (07:00 UTC+7) đến **09:30 ngày 09/12/2026, UTC+7**. WR và PNL lấy các lệnh đã đóng đến mốc này; Max DD dùng vốn cuối ngày, chốt đến hết **08/12/2026**. 689 nến trước ngày bắt đầu chỉ để warmup factor, không mang vị thế hoặc PNL vào tài khoản mới.
 
 ## Chạy nhanh
 
@@ -27,24 +27,24 @@ Chỉ định thư mục kết quả:
 
 Kết quả tạo tại `results/`: bảng thông số, summary JSON/CSV, danh sách lệnh, vốn cuối ngày, đóng góp theo năm và biểu đồ PNG/SVG. `reference_results/` giữ kết quả đã kiểm chứng để đối chiếu.
 
-## Kết quả chuẩn của snapshot
+## Kết quả chuẩn từ 01/05/2026 đến snapshot hiện tại
 
 Vốn ban đầu **10.000 USDT**, ngân sách **500 USDT/lệnh**, đủ 20 coin.
 
 | Chỉ tiêu | Giá trị |
 | --- | ---: |
-| Lệnh đã đóng | 3.108 |
-| Lệnh thắng trước phí | 2.205 |
-| Winrate trước phí | 70,95% |
-| PNL sau phí | +14,85% |
-| PNL sau phí, USDT | +1.485,08 |
-| Max Draw Down theo vốn cuối ngày | −11,57% |
-| Vốn cuối ngày cuối cùng | 11.485,08 USDT |
-| Đỉnh → đáy của Max DD | 05/04/2025 → 03/05/2026 |
+| Lệnh đã đóng | 756 |
+| Lệnh thắng trước phí | 591 |
+| Winrate trước phí | 78,17% |
+| PNL sau phí | +13,96% |
+| PNL sau phí, USDT | +1.396,14 |
+| Max Draw Down cuối ngày sau phí | −1,82% |
+| Vốn cuối ngày cuối cùng | 11.396,14 USDT |
+| Đỉnh → đáy của Max DD | 29/10/2026 → 05/11/2026 |
 
 ![Đường vốn và Max Draw Down cuối ngày](reference_results/v2_stable_eod.png)
 
-Đây là kết quả backtest của snapshot nêu trên. Rổ 20 coin được chọn theo danh mục hiện tại; ENA chỉ tham gia từ lúc có dữ liệu. Tổng chi phí hai chiều 0,10% trên notional lúc vào, bao gồm phần slippage mô phỏng; funding chưa được đưa vào. Stop được mô phỏng theo OHLC, chưa mô phỏng độ sâu sổ lệnh hoặc độ trễ thực thi của người dùng.
+Đây là kết quả backtest của snapshot nêu trên. Rổ cố định gồm 20 coin có đủ dữ liệu trong kỳ backtest. Tổng chi phí hai chiều 0,10% trên notional lúc vào, bao gồm phần slippage mô phỏng; funding chưa được đưa vào. Stop được mô phỏng theo OHLC, chưa mô phỏng độ sâu sổ lệnh hoặc độ trễ thực thi của người dùng.
 
 ## Logic chính
 

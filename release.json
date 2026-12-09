@@ -1,10 +1,16 @@
 {
   "name": "Signal_GFIVIP_4h_V2_Stable",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "prepared_date_local": "2026-12-09",
   "timezone": "Asia/Bangkok",
-  "snapshot_last_complete_date": "2026-12-04",
+  "snapshot_last_complete_date": "2026-12-08",
   "strategy_sha256": "2c0d9ede50ee9768f7544e17e7a4bf81bee08220240aae13f0ba49722f29ec83",
   "scope": "Standalone strategy, frozen offline backtest and developer integration specification",
-  "reference_summary": "expected_summary.json"
+  "reference_summary": "expected_summary.json",
+  "backtest_start_date": "2026-05-01",
+  "data_asof_ms": 1796783400000,
+  "data_asof_local": "09/12/2026 09:30 UTC+7",
+  "winrate_basis": "before fees; closed trades through snapshot",
+  "pnl_basis": "after modeled fees; closed trades through snapshot",
+  "max_dd_basis": "after recognized fees; completed EOD NAV UTC+7"
 }

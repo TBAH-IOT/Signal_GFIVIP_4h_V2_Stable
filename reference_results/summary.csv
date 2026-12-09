@@ -1,2 +1,2 @@
-start_date,last_complete_date,n_closed,n_open,gross_wins,winrate_before_cost_pct,net_pnl_usdt,pnl_after_cost_pct,max_dd_eod_pct,profit_factor,ending_equity_usdt,dd_peak_date,dd_trough_date,dd_days,recovery_date
-2024-01-01,2026-12-04,3108,0,2205,70.94594594594594,1485.0837762036954,14.850837762036953,-11.574866070330502,1.1291365528144375,11485.083776203694,2025-04-05,2026-05-03,393,2026-11-21
+start_date,data_asof_ms,data_asof_local,last_complete_date,n_closed,n_open,gross_wins,winrate_before_cost_pct,net_pnl_usdt,pnl_after_cost_pct,max_dd_eod_pct,profit_factor,ending_equity_usdt,dd_peak_date,equity_asof_usdt,n_closed_eod,n_open_eod,net_pnl_eod_usdt,dd_trough_date,dd_days,recovery_date
+2026-05-01,1796783400000,09/12/2026 09:30 UTC+7,2026-12-08,756,0,591,78.17460317460318,1396.1362590845708,13.961362590845708,-1.8177185420107933,1.6918489297869646,11396.136259084571,2026-10-29,11396.136259084573,756,0,1396.1362590845708,2026-11-05,7,2026-11-21
