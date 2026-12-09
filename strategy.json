@@ -1,0 +1,35 @@
+{
+  "name": "V2 stable ATR trailing",
+  "direction": "LONG",
+  "execution": {
+    "family": "atr_trailing",
+    "label": "ATR trail activation 1.0, gap 0.75",
+    "budget": 500.0,
+    "entry": 0,
+    "delay": 0,
+    "gap": 0.0,
+    "gap_atr": false,
+    "wait": 12,
+    "stop": 4.0,
+    "target": 0.0,
+    "activate": 1.0,
+    "trail": 0.75,
+    "breakeven": 0.0,
+    "partial": false,
+    "exit_atr": true,
+    "id": "e073"
+  },
+  "signal": {
+    "momentum_bars": 16,
+    "mom_lower_quantile": 0.03,
+    "basis_max": -0.001,
+    "rolling_window": 672,
+    "min_periods": 168,
+    "event": "active false-to-true on closed15m bars",
+    "entry": "next15m open"
+  },
+  "atr": "TR EWM alpha1/14 adjust=False min14 on closed15m, divided by signal close, frozen at entry.",
+  "exit": "InitialSL4ATR; activate at+1ATR; trail gap.75ATR using completed5m highs, effective next5m; maxhold4h.",
+  "costs": "Entry5bps+exit5bps on entry notional; total10bps including modeled slippage, funding excluded.",
+  "reporting": "GrossWR; net realized PnL/10000; EOD NAV at23:59:59.999 UTC+7 including floating PnL and recognized costs."
+}

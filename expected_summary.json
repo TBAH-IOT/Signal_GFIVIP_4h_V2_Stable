@@ -1,0 +1,17 @@
+{
+  "start_date": "2024-01-01",
+  "last_complete_date": "2026-12-04",
+  "n_closed": 3108,
+  "n_open": 0,
+  "gross_wins": 2205,
+  "winrate_before_cost_pct": 70.94594594594594,
+  "net_pnl_usdt": 1485.0837762036954,
+  "pnl_after_cost_pct": 14.850837762036951,
+  "max_dd_eod_pct": -11.574866070330502,
+  "profit_factor": 1.1291365528144377,
+  "ending_equity_usdt": 11485.083776203694,
+  "dd_peak_date": "2025-04-05",
+  "dd_trough_date": "2026-05-03",
+  "dd_days": 393,
+  "recovery_date": "2026-11-21"
+}

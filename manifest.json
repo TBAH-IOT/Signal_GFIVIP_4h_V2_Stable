@@ -1,0 +1,332 @@
+{
+  "start_ms": 1704067200000,
+  "end_ms": 1796405400000,
+  "coins": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "ZEC",
+    "BNB",
+    "XRP",
+    "NEAR",
+    "DOGE",
+    "UNI",
+    "SUI",
+    "ENA",
+    "LINK",
+    "AVAX",
+    "ADA",
+    "BCH",
+    "FIL",
+    "LTC",
+    "DOT",
+    "ARB",
+    "AAVE"
+  ],
+  "datasets": [
+    {
+      "coin": "BTC",
+      "files": {
+        "5m": {
+          "file": "data/BTC_5m.npz",
+          "sha256": "e1f769a7eca3b661b7747717ceca2cb062d76de2f5a2d5fbbc8955fe4a29fd01",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/BTC_15m.npz",
+          "sha256": "1b056ec8ff19f0c4f6dff9aa111307fcd541a23346714af590bf0e44598e2b45",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "ETH",
+      "files": {
+        "5m": {
+          "file": "data/ETH_5m.npz",
+          "sha256": "82e38ca083b39efe7aaa8923be9fd9a5424315e7e24e29b30b4aecf52c78edba",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/ETH_15m.npz",
+          "sha256": "ca44ffa9cb1095566614f34483ef243cc0af966880e7cd54d619953ad755ae8e",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "SOL",
+      "files": {
+        "5m": {
+          "file": "data/SOL_5m.npz",
+          "sha256": "072c86844a3b3b078f8c1660c50ba0ac8adece4c37d56b3c3604b9e0138d0e30",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/SOL_15m.npz",
+          "sha256": "02b4fe3799e8cb22f2c6d76ce2cab24e42803b92135dbf42a40588743688b3a1",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "ZEC",
+      "files": {
+        "5m": {
+          "file": "data/ZEC_5m.npz",
+          "sha256": "feac64881a2d946d209f9518fdc1149e2e43a7348c7a4a0812fb677a443da124",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/ZEC_15m.npz",
+          "sha256": "68a71a684825f26b6ac16ad8084ce4a99527cc1ed83a73f843989d5b5c551e7f",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "BNB",
+      "files": {
+        "5m": {
+          "file": "data/BNB_5m.npz",
+          "sha256": "bfde953c4a19914c1ab87e4494b10de8b1cc0a5af71b4749bc11c6f8722a6ea9",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/BNB_15m.npz",
+          "sha256": "c9ec131b2d6864104efed345fbd371c9d41e4b77bf141d220667896ac56646e1",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "XRP",
+      "files": {
+        "5m": {
+          "file": "data/XRP_5m.npz",
+          "sha256": "64d1dd9ed440985484b7e9a9d7c437015dc32a4f7e1eb694e93afef68beeb98d",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/XRP_15m.npz",
+          "sha256": "353e702567fd6ad8ad6dcbd862ab018e10f2754b35625ca5cba5ca66433f8f2a",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "NEAR",
+      "files": {
+        "5m": {
+          "file": "data/NEAR_5m.npz",
+          "sha256": "29c445eeab2dc6dda8d4cc272c8d85452ecd54d598656dc2f438cfc9858c44e0",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/NEAR_15m.npz",
+          "sha256": "1544b165e1332c6fbd008bb96dcd963884373bc0fe402f33f9145bfc7491cf8c",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "DOGE",
+      "files": {
+        "5m": {
+          "file": "data/DOGE_5m.npz",
+          "sha256": "2e505b4de8e71bb5367386cb4bc30e4e56f7fc9bb7ad55adc382a6881c48e7bb",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/DOGE_15m.npz",
+          "sha256": "9ed4a6b1a8a3d724152f8053f5cb2a751d8daa45f81847c4affa134324f4788c",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "UNI",
+      "files": {
+        "5m": {
+          "file": "data/UNI_5m.npz",
+          "sha256": "bb914506894d3ca1044afff7cd18f022332866f7dd4ed373a6db29911f09f208",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/UNI_15m.npz",
+          "sha256": "ceaf6037a37ca31151e515aff34eafd88f4fd4b9200ef85766641f9951e41c80",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "SUI",
+      "files": {
+        "5m": {
+          "file": "data/SUI_5m.npz",
+          "sha256": "76c7c265b2b1f04221b6aa258aaf4facadee47a70f1aea82f61ec780cdeb283d",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/SUI_15m.npz",
+          "sha256": "410c4d6c9ab4af5708568900191a3894bad392582389301f23c650f5d0de6b5a",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "ENA",
+      "files": {
+        "5m": {
+          "file": "data/ENA_5m.npz",
+          "sha256": "ea456b1103859460795817e2a15210862101d918ee1100a7dc6468f91dde5c20",
+          "rows": 281149
+        },
+        "15m": {
+          "file": "data/ENA_15m.npz",
+          "sha256": "8d776b47f1dc51a5b20b7afd0f227eafd8021f7ba477576c48015908763da1c7",
+          "rows": 93717
+        }
+      }
+    },
+    {
+      "coin": "LINK",
+      "files": {
+        "5m": {
+          "file": "data/LINK_5m.npz",
+          "sha256": "bd8ea72aa295bce0fef8caa458572d73a1fa4559fe44084e7e1b8d6eef9a684d",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/LINK_15m.npz",
+          "sha256": "2652a0dc15ce2ed7e4fd3d2cba94a23ea6690797847fef585230ec0c41efe5b0",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "AVAX",
+      "files": {
+        "5m": {
+          "file": "data/AVAX_5m.npz",
+          "sha256": "cab72a9779ab1dff6595478096debfd996d013439462f6b0efedb194a50dcfc6",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/AVAX_15m.npz",
+          "sha256": "9bc65c412aed157eb9ea5675f7e15cfd0a1628fcd6bc9492831f4af1144852cd",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "ADA",
+      "files": {
+        "5m": {
+          "file": "data/ADA_5m.npz",
+          "sha256": "0169856f205c9cd0993c726fcd4dfaec373a31d034fa8d7b4b95e73b75c3ea7f",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/ADA_15m.npz",
+          "sha256": "2d5f445e2ab92c333e72183e322e49c03466fd1df79d8aed5b57eabe8870692c",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "BCH",
+      "files": {
+        "5m": {
+          "file": "data/BCH_5m.npz",
+          "sha256": "0b210697d33fe3384059c8275f120165b3789d5bd55574ae0db9ced9ec549a14",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/BCH_15m.npz",
+          "sha256": "1ffc940ddf5b3ac8091f61252ef441bf61e5cc99d359ea11d19a4a72cf2dfdaf",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "FIL",
+      "files": {
+        "5m": {
+          "file": "data/FIL_5m.npz",
+          "sha256": "c4dfcc26191042bdd33b27f869e7274b5c02ac484d12155b2f16041fb29232ea",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/FIL_15m.npz",
+          "sha256": "0659d95a0b6f0dfc8756835f4d77414251a09eef92347014be42c3a7292bd2e7",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "LTC",
+      "files": {
+        "5m": {
+          "file": "data/LTC_5m.npz",
+          "sha256": "7c22541562e7b3428e960ae6185aeb1c2ff296af5b63fb7d78d90c829e390389",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/LTC_15m.npz",
+          "sha256": "d6c7efbde426d11e283e71e8a339b06b8c341b2887be80f426d897a1fedca7f2",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "DOT",
+      "files": {
+        "5m": {
+          "file": "data/DOT_5m.npz",
+          "sha256": "5f8318210f2df75ffbd34078dbbfd992961e3de34b8f00ac4b245937a27acc38",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/DOT_15m.npz",
+          "sha256": "39cb808008d401e1bf1666603ef2a9d557a4d537443959fb57e4746059a91516",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "ARB",
+      "files": {
+        "5m": {
+          "file": "data/ARB_5m.npz",
+          "sha256": "7507609aa3fbafc6e7ba43124b78a468e4608de284352bfd8e8b17dd54cd006a",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/ARB_15m.npz",
+          "sha256": "6a90e45ae015abea10af03793fc9b836b5190f7f5c61c157a99d53e82dc4d6ac",
+          "rows": 103288
+        }
+      }
+    },
+    {
+      "coin": "AAVE",
+      "files": {
+        "5m": {
+          "file": "data/AAVE_5m.npz",
+          "sha256": "046ccee9b4f72fe3f90515ec2f3b5cd3d0ffe1b99949f4a717501a2cd5e0db05",
+          "rows": 307795
+        },
+        "15m": {
+          "file": "data/AAVE_15m.npz",
+          "sha256": "92a0325f7e97d254b571ec718fd1b26b2141e94e448ddb4790ec4b7e31081316",
+          "rows": 103288
+        }
+      }
+    }
+  ],
+  "last_complete_local_date": "2026-12-04",
+  "timezone": "Asia/Bangkok",
+  "history_policy": "Includes 689 closed15m warmup bars before2024 where listed; no synthetic prelisting prices. Last source row contributes only its open.",
+  "source_update_manifest_sha256": "f0337bd14f2eedfc9a19778005867eae2fc8bf62e44bd1fe404dfbe2f3a71b71"
+}
